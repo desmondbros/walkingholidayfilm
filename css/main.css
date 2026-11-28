@@ -106,7 +106,7 @@ h3 {
 
 p {font-size: 1.2em;line-height: 1.4;font-weight: 400;text-align: left;}
 
-.center {text-align: center;}
+.center {text-align: center !important;}
 .left {text-align: left;}
 .underline {text-decoration: underline;}
 
@@ -339,6 +339,23 @@ nav ul li a:hover {
 .grid-two_right {order: 0;}
 
 .grid-text {padding-bottom: 6em; padding-top: 6em;}
+
+.grid-tickets {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.ticket-event {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 1em;
+  padding-right: 1em;
+  justify-content: end;
+  border: 1px solid var(--white-colour);
+}
+
+.ticket-item {flex: 50%;}
 
 img.poster {
  height: 500px;
@@ -602,7 +619,8 @@ img.poster {
     font-size: 1.6em;
 }
 
-.logline {font-size: 2em; text-align: left;}
+.logline {font-size: 1.4em; text-align: left;}
+.logline-2 {font-size: 2em; text-align: left;}
 
 .block-half {
     min-height: 50vh; 
