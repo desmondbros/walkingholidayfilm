@@ -348,21 +348,25 @@ nav ul li a:hover {
     margin: auto;
 }
 
+.grid-tickets h2 {margin-top: 80px; margin-bottom: 20px;}
+
 .ticket-event {
   display: flex;
   flex-wrap: wrap;
   padding-left: 1em;
   padding-right: 1em;
-  justify-content: end;
+  justify-content: center;
+  align-items: center;
   border: 1px solid var(--white-colour);
 }
 
-.ticket-item {flex: 50%; padding: 10px;}
+.ticket-item {flex: 33.33%; padding: 10px; text-align: center;}
+.ticket-location p {font-weight: 600; font-size: 1.6em;}
 
 img.poster {
  height: 500px;
  width: auto;
- margin: 0, auto;
+ margin: 0 auto;
 }
 
 .bg-overlay {
