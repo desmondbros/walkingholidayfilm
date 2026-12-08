@@ -774,6 +774,12 @@ img.poster {
     transition: 0.4s ease;
 }
 
+.review-box {
+    border: 1px solid var(--white-colour);
+    border-radius: 8px;
+    padding: 1em;
+}
+
 
 @media only screen and (min-width: 600px) {
     .home-text.home {
