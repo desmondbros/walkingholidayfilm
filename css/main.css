@@ -178,21 +178,24 @@ header {
   #menuToggle span
   {
     display: block;
-    margin-top: -10px;
-    font-size: 4em;
+    font-size: 1em;
+    font-weight: 400;
+    padding: 10px;
     position: relative;
-    color: var(--white-colour);
-    outline: var(--white-colour);
+    color: var(--black-colour);
+    outline: var(--black-colour);
     z-index: 50;
     transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
                 opacity 0.55s ease;
+    background-color: var(--white-colour);
+    border-radius: 4px;
   }
-  
-  #menuToggle input:checked ~ span
+
+  #menuToggle span::before {content: "Menu";}
+
+  #menuToggle input:checked ~ span::before
   {
-    opacity: 1;
-    color: var(--white-colour);
-    transform: rotate(135deg);
+    content: "Close";
   }
 
   #menuToggle input:checked ~ .hide-mobile
