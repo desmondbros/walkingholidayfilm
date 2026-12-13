@@ -30,23 +30,22 @@
         <nav>
             <div class="menuToggle" id="menuToggle">
                 <input type="checkbox" class="toggle" name="menuTog">
-                <span></span>
                 <ul class="show-desktop hide-mobile black" id="nav">
                     <li><a href="/tickets" class="hover-fill">cinema tickets</a></li>                                
                     <li><a href="#newsletter" class="hover-fill smoothscroll">newsletter</a></li>
                     <li><a href="#trailer" class="hover-fill smoothscroll">trailer</a></li>
-                    <li><a href="#how-to-watch" class="hover-fill smoothscroll">how to watch</a></li>
-                    <li><a href="#enquiries" class="hover-fill smoothscroll">contact</a></li>
+                    <li><a href="/reviews" class="hover-fill">reviews</a></li>
+                    <li><a href="/how-to-watch" class="hover-fill">how to watch</a></li>
                 </ul>
             </div>
         </nav>
         </header>
-    <div>
+    <div class="container">
         <div class="home-text home">   
                 <h1 style="color: var(--yellow-colour);">Walking Holiday</h1>
                 <div class="home-buttons">
-                    <div><a href="#cinema" class="button button-arrow smoothscroll">cinema release</a></div>
-                    <div><a class="button button-play video-overlay-youtube video-module" data-youtube="W4kishZ8uVY"> Watch Trailer</a></div>
+                    <a href="/tickets" class="button button-arrow smoothscroll">Irish cinema release</a>
+                    <a class="button button-play video-overlay-youtube video-module" data-youtube="W4kishZ8uVY"> Watch Trailer</a>
                 </div>
             </div>
         </div>
@@ -73,7 +72,11 @@
     </div>
     <div class="container container-short" style="margin-top: 6em;">
         <p class="center" style="font-weight: 600; font-size: 1.8em; text-transform: uppercase;">In Irish cinemas now. <b style="color: var(--yellow-colour);">New dates added.</b></p>
-        <div class="center"><a href="#cinema" class="button button-arrow smoothscroll center">cinema tickets</a></div>
+        <p class="center" style="font-weight: 600; font-size: 1.8em; text-transform: uppercase;"><b style="color: var(--yellow-colour);">New:</b> <a href="https://ifi.ie/films/walking-holiday" class="hover-underline underline">Dublin premiere in IFI</a>.</p>
+        <div class="buttons-holder">
+            <a href="/tickets" class="button button-arrow">cinema tickets</a>
+            <a href="#newsletter" class="button button-arrow button-outline-light smoothscroll">newsletter</a>
+        </div>
     </div>
 
     <div class="container block-half block-black flexIt" id="info">
@@ -81,92 +84,72 @@
             <div>
                 <p class="logline">Seán quits his office job to walk the Camino de Santiago in memory of his mother, but takes a detour when he meets Ana, a Galician grandmother walking for her own journey of grief. Although they don't speak the same language, they share their lives and grief with each other, discovering the simple pleasure of finding a new friend, despite your differences. </p>
             </div>  
-            <div class="block-black" id="trailer">
-                    <h2 style="padding-top: 1em;">Trailer</h2>
-                    <div class="iframe-container">
-                        <lite-youtube videoid="W4kishZ8uVY" playlabel="Walking Holiday official trailer" style="background-image: url('/images/trailer-walking-holiday-el-mismo-camino-2.webp');" class="scroll-reveal fadeUp"></lite-youtube>
-                    </div>
-            </div> 
             <br>
-             <br>
-             <div class="review-box">
+            <br>
+            
+        </div>
+    </div>
+    <div class="container container-short block-black" id="trailer">
+        <h2 style="padding-top: 1em;">Trailer</h2>
+        <div class="iframe-container">
+            <lite-youtube videoid="W4kishZ8uVY" playlabel="Walking Holiday official trailer" style="background-image: url('/images/trailer-walking-holiday-el-mismo-camino-2.webp');" class="scroll-reveal fadeUp"></lite-youtube>
+        </div>
+    </div> 
+
+    <div class="container" id="reviews" style="margin: 10em 0;">
+        <div class="container-short">
+            <div class="review-box">
                 <img src="/images/stars_4_5.svg" alt="4.5 stars" style="width: 200px; max-width: 50%;">
                 <p class="logline-2">“This a bona fide cinematic experience. Watch it in cinemas if you can.”</p>
                 <a href="https://www.filmireland.net/review-walking-holiday-el-mismo-camino/" class="underline"><p>Peter Lonsdale - Film Ireland</p></a>
-            </div>  
+            </div>
+            <div>
+                <div class="review-box">
+                    <p class="logline-2">“A joy to watch.”</p>
+                    <a><p>Irish Examiner</p>
+                </div>
+                <div class="review-box">
+                    <p class="logline-2">“Charming, moving.”</p>
+                    <p>Joe.ie</p>
+                </div>
+            </div>
+            <div class="center"><a href="/reviews" class="button button-arrow center">see all reviews</a></div>
         </div>
     </div>
 
     <div class="container block-black" id="cinema">
         <h2 style="color: var(--yellow-colour); padding-top: 2em; font-family: var(--primary-font);">Irish Cinema Release</h2>
-        <div class="flexIt"><img src="/images/poster-walking-holiday-EN.webp" alt="Walking Holiday film poster" class="poster" loading="lazy"></div>
-        <div class="container-short">
-            <h2>Only in Cinema.</h2>
-            <p class="center">In Irish cinemas from Friday 4th December until Thursday 10th December.</p>
-            <p style="color: var(--yellow-colour); padding-top: 2em;"><b>NEW DATES ADDED</b></p>
-            <p>Due to popular demand, additional dates have been added to the following locations:</p>
-            <p>- Arc Cork (extra week, until Weds 16th Dec)</p>
-            <p>- Cinemax Bantry (extra 4 days, thru Monday 14th Dec)</p>
-            <p>- Clonakilty Park Cinema (extra 4 days: Fri 11, Tues 15, Weds 16, Thurs 17)</p>
-            <p>- EYE Cinema Galway (extra day: Fri 11)</p>
-            <p>NOTE: Please check the cinema's website for latest info and times to avoid disappointment.</p>
+        <div class="grid-two review-box">
+            <img src="/images/poster-walking-holiday-EN.webp" alt="Walking Holiday film poster" class="poster" loading="lazy">
+            <div class="container-short center">
+                <h2>Only in Cinemas.</h2>
+                <p class="center">In selected Irish cinemas from Friday 4th December 2026 until January 2027.</p>
+                <p class="center" style="color: var(--yellow-colour); padding-top: 2em;"><b>NEW DATES ADDED</b></p>
+                <p>Due to popular demand, additional dates have been added to the following locations:</p>
+                <p>- <a href="https://cork.arccinema.ie/" class="underline hover-underline">Arc Cinema Cork</a> (extra week, until Weds 16th Dec)</p>
+                <p>- <a href="https://cinemaxbantry.com/event/116112" class="underline hover-underline">Cinemax Bantry</a> (extra 4 days, thru Monday 14th Dec)</p>
+                <p>- <a href="https://www.clonakiltyparkcinema.ie/whatson" class="underline hover-underline">Clonakilty Park Cinema</a> (extra 4 days: Fri 11, Tues 15, Weds 16, Thurs 17)</p>
+                <p class="center" style="color: var(--yellow-colour); padding-top: 2em;"><b>COMING SOON</b></p>
+                <p><b>DUBLIN</b> | <a href="ifi.ie/films/walking-holiday" class="underline hover-underline">Irish Film Institute</a>: January 01 - 07</p>
+                <p><b>DONEGAL</b> | Buncrana Cinema: January 15, 16, 17</p>
+                <p>NOTE: Please check the cinemas' websites for the latest info and times to avoid disappointment.</p>
+
+                <div class="center"><a href="/tickets" class="button button-arrow center">see all cinema listings</a></div>
+            </div>    
         </div>
-        <div class="grid-tickets">
-            <h2>Cork</h2>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://www.omniplex.ie/cinema/showtimes/cork" class="hover-underline"><p>Omniplex Mahon Point</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily 6:30pm</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://www.omniplex.ie/cinema/showtimes/cork">Buy Tickets Now</a></div>
-            </div>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://cork.arccinema.ie/" class="hover-underline"><p>Arc Cinema Cork</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily, various times</p>
-                <p><b style="color: var(--yellow-colour);">NEW:</b> Fri 11th Dec - Weds 16th, daily - various times</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://cork.arccinema.ie/">Buy Tickets Now</a></div>
-            </div>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://www.clonakiltyparkcinema.ie/whatson" class="hover-underline"><p>Clonakilty Park Cinema</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily (Sat/Sun 7pm, Mon-Thurs 7:20pm)</p>
-                <p><b style="color: var(--yellow-colour);">NEW:</b> Fri 11th Dec, Tues 15, Weds 16, Thurs 17 - various times</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://www.clonakiltyparkcinema.ie/whatson">Buy Tickets Now</a></div>
-            </div>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://cinemaxbantry.com/event/116112" class="hover-underline"><p>Cinemax Bantry</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily, (Fri 6:45pm, Sat/Sun 6:15pm, Mon-Thurs 6:45pm)</p>
-                <p><b style="color: var(--yellow-colour);">NEW:</b> Fri 11th Dec - Mon 14th, daily - 6:30pm</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://cinemaxbantry.com/event/116112">Buy Tickets Now</a></div>
-            </div>
-            <h2>Limerick</h2>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://www.omniplex.ie/cinema/showtimes/limerick" class="hover-underline"><p>Omniplex Limerick</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily, 6:30pm</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://www.omniplex.ie/cinema/showtimes/limerick">Buy Tickets Now</a></div>
-            </div>
-            <h2>Galway</h2>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://www.eyecinema.ie/movies/1000054118-walking-holiday/" class="hover-underline"><p>EYE Cinema</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily, various times</p>                
-                <p><b style="color: var(--yellow-colour);">NEW:</b> Fri 11th Dec - 12:00</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://www.eyecinema.ie/movies/1000054118-walking-holiday/">Buy Tickets Now</a></div>
-            </div>
-            <h2>Mayo</h2>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://www.mayomovieworld.ie/movies/walking-holiday-2026" class="hover-underline"><p>Mayo Movie World</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Twice Daily, 6:30pm & 8:30pm</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://www.mayomovieworld.ie/movies/walking-holiday-2026">Buy Tickets Now</a></div>
-            </div>
-            <h2>Meath</h2>
-            <div class="ticket-event">
-                <div class="ticket-item ticket-location"><a href="https://navan.arccinema.ie/" class="hover-underline"><p>Arc Cinema Navan</p></a></div>
-                <div class="ticket-item ticket-times"><p>Fri 4th Dec - Thurs 10th, Daily, various times</p></div>
-                <div class="ticket-item ticket-tickets"><a class="button button-black" href="https://navan.arccinema.ie/">Buy Tickets Now</a></div>
-            </div>
+    </div>
 
-            <p>More to be announced.</p>
-            <p>To be the first to know when tickets are available, sign up to our <a href="#newsletter" class="smoothscroll underline">mailing list</a>.</p>
-            <div class="center"><a href="#newsletter" class="smoothscroll scroll-reveal fadeIn button button-arrow">Sign up for newsletter</a></div>
-
-        </div>    
+    <div class="container block-half block-white flexIt" id="newsletter">
+        <div class="container-short center">
+            <div class="text-box newsletter">
+                <h2>Join Our Mailing List</h2>
+                <p>Sign up to our newsletter to follow us on our film journey. The latest updates, including when & where to watch the film.</p>
+                <p>We'll only send news about <i>Walking Holiday</i>, very infrequently. We'll never share your data with others.</p>
+                
+               <iframe width="100%" height="520" src="https://a9da7df6.sibforms.com/v2/serve/MUIFAB9GS2BWBGNdbnvEZ96rVrVazRnniOubf4XY4ChSkGbwLUSnFxEy-C4Pb_EugY1DNwdmBv70eWK160_9W0FGrUZ8ihXyd5FchDp1uVZPr6g1E29EzjY4uOtjwJ9qOlwaQLBR6I8npDnkIPcJsUa53MV7HYy2yRgsEQsCfSLfwwGuxCoO8leLJt5oOH6fwRfmW3v1UCGBdpIYIw==" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;" loading="lazy"></iframe>
+                <p class="form-terms">We will never share your data with others. By signing up, you agree to receive emails from us about this film. You can unsubscribe at any time.</p>
+            </div>  
+        </div>
     </div>
 
     <div class="container block-half block-black" id="festivals">
@@ -204,9 +187,9 @@
     </div>
 
     <div class="container block-half block-white flexIt" id="news">
-        <div class="container-short center">
+        <div class="center">
             <h2>News</h2>
-            <div class="grid-two">
+            <div class="news grid-two">
                 <div class="text-box news block-white left">                    
                     <img src="/images/festivals-kerry-walking-holiday-1-colleen-murphy.webp" alt="Walking Holiday wins Best Irish Narrative Feature" loading="lazy">
                     <h2>Best Irish Narrative Feature</h2>
@@ -222,44 +205,17 @@
                     <h2>Elena Seijo Wins Best Performance</h2>
                     <p>Awarded at the Ourense Film Festival in the Panorama Galicia Official Section</p> 
                 </div>
-                <div class="text-box news block-white left">                    
-                    <img src="/images/festivals-ourense-award-1-walking-holiday.webp" alt="Walking Holiday wins Best Screenplay at Ourense Film Festival - El Mismo Camino" loading="lazy">
-                    <h2>Best Screenplay at Ourense Film Festival</h2>
-                    <p>Best Screenplay for Cian Desmond</p>   
-                </div>
-                <div class="text-box news block-white">
-                    <h2>Walking Holiday Comes to Kerry</h2>
-                    <div class="laurel-holder">
-                        <img src="/images/Laurels-Kerry-Film-Festival-2026.png" alt="laurel - Walking Holiday - El Mismo Camino" class="laurel" loading="lazy">
-                    </div>
-                    <p>Kerry International Film Festival 2026</p>
-                    <p>Friday, 16th October</p>
-                    <div class="center"><a href="https://kerryfilm2026.eventive.org/All_Films/6aaa7923fc0fb0ab9bbe6b73" class="scroll-reveal fadeIn button button-blue button-arrow white">Tickets & Programme</a></div>
-                </div>
-                <div class="text-box news block-white left">                    
-                    <img src="/images/festivals-ourense-walking-holiday-1-600w.jpg" alt="Walking Holiday premiere in Ourense - El Mismo Camino" loading="lazy">
-                    <h2>Spain Premiere</h2>
-                    <p> Ourense Film Festival 2026</p>                    
-                    <p>Tues, 28th Sept & Fri 2nd Oct</p>
-                    <div class="center"><a href="https://ouffestival.gal/en/film/walking-holiday/" class="scroll-reveal fadeIn button button-blue button-arrow white">Tickets & Programme</a></div>
-                </div>
-                <div class="text-box news block-white">
-                    <img src="/images/festivals-galway-walking-holiday-600w.jpg" alt="Walking Holiday world premiere Galway Film Fleadh Ireland - El Mismo Camino" loading="lazy">
-                    <h2>Sold-out World Premiere</h2>
-                    <p>Galway Film Fleadh 2026</p>
-                    <p>Thursday, 9th July</p>
-                    <div class="center"><a href="https://www.galwayfilmfleadh.com/project/walking-holiday/" class="scroll-reveal fadeIn button button-blue button-arrow white">Tickets & Programme</a></div>
-                </div>
             </div>
+            <div class="center"><a href="/news" class="button button-arrow center">see all news</a></div>
         </div>
     </div>
 
 
-    <div class="container block-half block-white flexIt" id="how-to-watch">
+    <div class="container block-half block-black flexIt" id="how-to-watch">
         <div class="container-short center">
             <div class="text-box block-black">
                 <h2>How to Watch</h2>
-                <p>If you're interested in watching the film, thank you! The film is being released in Irish cinemas from Friday 4th December. So you can check <a href="#cinema" class="underline">showtimes</a> to see if the film is playing at a cinema near you.</p>
+                <p>If you're interested in watching the film, thank you! The film is being released in Irish cinemas from Friday 4th December until January 2027. So you can check <a href="/tickets" class="underline">showtimes</a> to see if the film is playing at a cinema near you.</p>
                 <p>To watch the film in the future, sign up to our <a href="#newsletter" class="smoothscroll underline">mailing list</a>, so we can let you know when and how to watch the film.</p>
                 <p>We are looking forward to bringing the film to cinemas around the world. Signing up to our newsletter is the best to help make that happen.</p>
                 <p>After we finish with in-person screenings, we will make the film available to rent or stream online. We're a small team, and things take time, so we thank you for your patience!</p>
@@ -268,18 +224,6 @@
         </div>
     </div>
 
-    <div class="container block-half block-white flexIt" id="newsletter">
-        <div class="container-short center">
-            <div class="text-box newsletter">
-                <h2>Join Our Mailing List</h2>
-                <p>Sign up to our newsletter to follow us on our film journey. The latest updates, including when & where to watch the film.</p>
-                <p>We'll only send news about <i>Walking Holiday</i>, very infrequently. We'll never share your data with others.</p>
-                
-               <iframe width="540" height="320" src="https://a9da7df6.sibforms.com/serve/MUIFANKwOzzsD5W80R0HibJKAQqFnvug8u5uw4SHYqBt1xrlcJe42b9JQUliC__jdPMqYKORUzE74M7-y6RLRtz-pjDUo1ENvnKdlTTVz7ABjmgdzlOuWgvVByIQSxbo2HVQErZJpGOrqwhJOQyLI8-NP2_OPxUzib3PAp8rr8k0jRdI_8lQx_mDJgRawMWm3qrh6p8fRzpzYn8zHw==" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;"></iframe>
-                <p class="form-terms">We will never share your data with others. By signing up, you agree to receive emails from us about this film. You can unsubscribe at any time.</p>
-            </div>  
-        </div>
-    </div>
     
     <div class="container block-half flexIt" id="enquiries">
         <div class="container-short center">
