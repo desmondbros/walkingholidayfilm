@@ -193,6 +193,7 @@ header {
                 opacity 0.55s ease;
     background-color: var(--black-colour);
     border-radius: 4px;
+    opacity: 0;
   }
   
   #menuToggle span
@@ -205,14 +206,23 @@ header {
     position: relative;
     color: var(--white-colour);
     outline: var(--black-colour);
-    z-index: 50;
+    z-index: 70;
     transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
                 opacity 0.55s ease;
     background-color: var(--black-colour);
     border-radius: 4px;
   }
 
-    #menuToggle input::before {
+
+  #menuToggle label {
+    position: fixed;
+    top: 20px;
+    right: 10px;
+    z-index: 40;
+  }
+
+
+    #menuToggle label::before {
         opacity: 1;
         margin: auto;
         content: "Menu"; font-size: 1em;
@@ -228,24 +238,23 @@ header {
         border: 1px solid var(--white-colour);
     }
     
-    #menuToggle input:hover::before {
+    #menuToggle label:hover::before {
         background-color: var(--white-colour);
         border-color: var(--black-colour);
         color: var(--black-colour);
     }
 
-  #menuToggle input:checked::before
+  #menuToggle input:checked ~ #menuToggle label::before
   {
     content: "Close";
     background-color: var(--white-colour);
     color: var(--black-colour);
   }
 
-  #menuToggle input:checked
+  #menuToggle input:checked ~ label::before
   {
     background-color: var(--white-colour);
     color: var(--black-colour);
-    position: fixed;
   }
 
   #menuToggle input:checked ~ .hide-mobile
@@ -893,11 +902,10 @@ img.poster {
 
 @media only screen and (min-width: 600px) {
     .home-text.home {
-        left: 25px;
         text-align: center;
     }
     .home-text h1 {
-        text-align: left;
+        text-align: center;
         font-size: clamp(10vw, 6em, 100vw);
         line-height: 0.9em;
     }
@@ -921,6 +929,7 @@ img.poster {
         height: 90dvh;
     }
     .home-text.home {
+        left: 25px;
         bottom: 25vh;
     }
 
@@ -965,6 +974,7 @@ img.poster {
     }
     #menuToggle {margin-right: 20px;}
     #menuToggle span{display: none;}
+    #menuToggle label{display: none;}
     #menuToggle input{display: none;}
     #menuToggle input ~ .hide-mobile li
     {
